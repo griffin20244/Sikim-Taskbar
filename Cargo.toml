@@ -1,0 +1,14 @@
+[package]
+name = "sikim-taskbar"
+version = "0.1.0"
+edition = "2021"
+description = "A minimal Windows utility to toggle taskbar visibility."
+license = "GPL-3.0"
+repository = "https://github.com/griffin20244/Sikim-Taskbar"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
